@@ -13,7 +13,13 @@ With PhotoSync Desktop, you can easily set up a local file transfer service on y
 
 ## Download
 
-Please visit the **[Releases](../../releases)** page to download the latest installer for Windows and macOS.
+Please visit the **[Releases](https://github.com/freerein520/photosync/releases)** page and choose the ZIP for your computer:
+
+- Apple Silicon Mac: `photosync_desktop_mac_arm64_v<version>.zip`
+- Intel Mac: `photosync_desktop_mac_x86_64_v<version>.zip`
+- Windows x64: `photosync_desktop_windows_x64_v<version>.zip`
+
+Extract the ZIP before opening the application. Verify downloads with `SHA256SUMS.txt`.
 
 ## Included In This Release Folder
 
