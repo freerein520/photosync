@@ -1,0 +1,20 @@
+PRIVACY_MAC.md
+  s_05228d9a584b3b::t_de805fd44f65a0 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "36ba79583f3bc164759fc37d5351aa86d5c00074",
+  "prompts": {},
+  "logical_commit_id": "36ba79583f3bc164759fc37d5351aa86d5c00074",
+  "sessions": {
+    "s_05228d9a584b3b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a283ca-2bf4-7763-896a-35d331fa1cab",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "huxiaofei <huxiaofei@bigo.sg>"
+    }
+  }
+}
