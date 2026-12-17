@@ -1,0 +1,20 @@
+desktop-config.json
+  s_798dfc693f8c1e::t_fb3bacad3e49c6 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "34e19b6dd846e27cc015a8bd83a7624ffe25d70a",
+  "prompts": {},
+  "logical_commit_id": "34e19b6dd846e27cc015a8bd83a7624ffe25d70a",
+  "sessions": {
+    "s_798dfc693f8c1e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28301-4980-7013-862e-dcd19bc4ef3c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "huxiaofei <huxiaofei@bigo.sg>"
+    }
+  }
+}
