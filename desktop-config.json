@@ -1,0 +1,10 @@
+{
+  "github": {
+    "enabled": true,
+    "url": "https://github.com/freerein520/photosync/releases"
+  },
+  "macAppStore": {
+    "enabled": false,
+    "appId": null
+  }
+}
