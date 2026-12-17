@@ -1,0 +1,20 @@
+PRIVACY_IOS.md
+  s_798dfc693f8c1e::t_d8eecc8c2d8922 1-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c655a25c8f747424fa94b0532b9167c8f1bfb0cc",
+  "prompts": {},
+  "logical_commit_id": "c655a25c8f747424fa94b0532b9167c8f1bfb0cc",
+  "sessions": {
+    "s_798dfc693f8c1e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28301-4980-7013-862e-dcd19bc4ef3c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "huxiaofei <huxiaofei@bigo.sg>"
+    }
+  }
+}
